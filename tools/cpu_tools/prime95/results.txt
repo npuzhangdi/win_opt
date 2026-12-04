@@ -1,0 +1,5 @@
+[Wed Dec 20 21:50:29 2023]
+Cannot initialize FFT code, errcode=1010
+Unknown gwnum error code: 1010
+Cannot initialize FFT code, errcode=1010
+Unknown gwnum error code: 1010

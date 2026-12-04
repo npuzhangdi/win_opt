@@ -1,0 +1,15 @@
+V24OptionsConverted=1
+WorkPreference=0
+V30OptionsConverted=1
+WGUID_version=2
+StressTester=1
+UsePrimenet=0
+Left=104
+Top=104
+Right=1544
+Bottom=863
+W1=0 0 1422 339 0 -1 -1 -1 -1
+W2=0 339 1422 679 0 -1 -1 -1 -1
+
+[PrimeNet]
+Debug=0

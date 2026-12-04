@@ -1,0 +1,8 @@
+OldCpuSpeed=3504
+NewCpuSpeedCount=0
+NewCpuSpeed=0
+WorkerThreads=1
+CoresPerTest=2
+ComputerGUID=2258ca9c0dcd05ab6b79518cb2b3f0b8
+RollingAverage=1000
+RollingStartTime=0
